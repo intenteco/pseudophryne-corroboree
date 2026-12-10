@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/pseudophryne-corroboree> a eco:HerpetofaunaSpecimen ;
+    dct:title "Southern corroboree frog" ;
+    dwc:scientificName "Pseudophryne corroboree" ;
+    dwc:vernacularName "Southern corroboree frog" ;
+    dwc:order "Anura" ;
+    dwc:family "Myobatrachidae" ;
+    eco:bodyPlan "frog" ;
+    eco:bodyLengthM "0.028"^^xsd:decimal ;
+    eco:adultMassKg "0.002"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:buoyancySpecificGravity "1.02"^^xsd:decimal ;
+    eco:safeDistanceM "4.0"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudophryne-corroboree#socket_ground_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudophryne-corroboree#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudophryne-corroboree#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/pseudophryne-corroboree#socket_inspect> .
